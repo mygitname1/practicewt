@@ -1,0 +1,124 @@
+/* 图标字体样式 - 临时解决方案 */
+
+/* 由于实际环境中没有图标文件，这里提供CSS字符图标的替代方案 */
+
+.icon-font {
+    font-family: Arial, sans-serif;
+    font-style: normal;
+    speak: none;
+    display: inline-block;
+    text-decoration: inherit;
+    text-align: center;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+}
+
+/* 底部导航图标 - 使用emoji替代 */
+.icon-home::before { content: "🏠"; }
+.icon-practice::before { content: "✍️"; }
+.icon-progress::before { content: "📊"; }
+.icon-profile::before { content: "👤"; }
+
+/* 功能图标 */
+.icon-write::before { content: "✏️"; }
+.icon-star::before { content: "⭐"; }
+.icon-medal::before { content: "🏅"; }
+.icon-calendar::before { content: "📅"; }
+.icon-settings::before { content: "⚙️"; }
+.icon-help::before { content: "❓"; }
+.icon-back::before { content: "←"; }
+.icon-next::before { content: "→"; }
+.icon-close::before { content: "×"; }
+.icon-check::before { content: "✓"; }
+.icon-clear::before { content: "🗑️"; }
+.icon-undo::before { content: "↶"; }
+
+/* 状态图标 */
+.icon-success::before { content: "✅"; }
+.icon-error::before { content: "❌"; }
+.icon-warning::before { content: "⚠️"; }
+.icon-info::before { content: "ℹ️"; }
+
+/* 教育相关图标 */
+.icon-book::before { content: "📖"; }
+.icon-pencil::before { content: "✏️"; }
+.icon-brush::before { content: "🖌️"; }
+.icon-character::before { content: "字"; }
+.icon-stroke::before { content: "一"; }
+
+/* 社交图标 */
+.icon-wechat::before { content: "💬"; }
+.icon-share::before { content: "📤"; }
+
+/* 通用图标尺寸 */
+.icon-xs {
+    font-size: 24rpx;
+    width: 24rpx;
+    height: 24rpx;
+}
+
+.icon-sm {
+    font-size: 32rpx;
+    width: 32rpx;
+    height: 32rpx;
+}
+
+.icon-base {
+    font-size: 48rpx;
+    width: 48rpx;
+    height: 48rpx;
+}
+
+.icon-lg {
+    font-size: 64rpx;
+    width: 64rpx;
+    height: 64rpx;
+}
+
+.icon-xl {
+    font-size: 80rpx;
+    width: 80rpx;
+    height: 80rpx;
+}
+
+/* 图标颜色 */
+.icon-primary { color: #4CAF50; }
+.icon-secondary { color: #2196F3; }
+.icon-success { color: #4CAF50; }
+.icon-warning { color: #FF9800; }
+.icon-error { color: #F44336; }
+.icon-disabled { color: #999999; }
+.icon-white { color: #ffffff; }
+
+/* 圆形图标背景 */
+.icon-circle {
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icon-circle.bg-primary {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.icon-circle.bg-secondary {
+    background-color: #2196F3;
+    color: white;
+}
+
+.icon-circle.bg-gray {
+    background-color: #f0f0f0;
+    color: #666;
+}
+
+/* 在实际项目中的使用建议：
+   1. 使用iconfont.cn等图标库
+   2. 使用uni-icons组件库
+   3. 使用SVG图标
+   4. 使用图片图标
+   
+   当前方案仅为演示使用，生产环境建议使用专业图标方案
+*/
